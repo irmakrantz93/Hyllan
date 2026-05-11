@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__6f1f6bd7-9414-4a01-9b96-59154967b3f8__get_screenshot",
+      "mcp__6f1f6bd7-9414-4a01-9b96-59154967b3f8__get_metadata",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(chmod +x setup.sh)",
+      "Bash(./setup.sh)",
+      "mcp__6f1f6bd7-9414-4a01-9b96-59154967b3f8__get_design_context"
+    ]
+  }
+}
