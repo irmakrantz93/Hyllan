@@ -1,0 +1,7 @@
+{
+  "buildCommand": "cd prototyp/app && npm install && npm run build",
+  "outputDirectory": "prototyp/app/dist",
+  "installCommand": "echo 'deps installed in buildCommand'",
+  "framework": null,
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
